@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Declare Node.js 24.15.0 as the minimum supported version in package metadata
+- Updated development dependencies: `@electerious/eslint-config` from 6.0.0 to 7.0.1, `@electerious/prettier-config` from 5.0.0 to 6.0.0, `eslint` from 10.10.0 to 10.17.0, `prettier` from 3.6.2 to 3.10.3
+
 ## [5.0.0] - 2026-10-04
 
 ### Changed

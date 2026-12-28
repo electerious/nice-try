@@ -2,7 +2,8 @@
  * Executes an asynchronous function and returns its result, suppressing any errors that occur.
  *
  * @param {Function} fn - An asynchronous function to execute.
- * @returns {Promise<*>} The result of the function if it resolves successfully, otherwise undefined if an error is thrown.
+ * @returns {Promise<any>} The result of the function if it resolves successfully, otherwise undefined if an error is
+ *   thrown.
  */
 export default async function niceTry(fn) {
   try {

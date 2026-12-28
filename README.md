@@ -6,6 +6,8 @@ A function that tries to execute a function and discards any error that occurs.
 
 ## Install
 
+Requires Node.js 24.15.0 or newer.
+
 ```bash
 npm install nice-try
 ```

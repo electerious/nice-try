@@ -30,10 +30,13 @@
     "test": "npm run lint && node --test"
   },
   "devDependencies": {
-    "@electerious/eslint-config": "^6.0.0",
-    "@electerious/prettier-config": "^5.0.0",
-    "eslint": "^10.8.1",
-    "prettier": "^3.6.2"
+    "@electerious/eslint-config": "^7.0.1",
+    "@electerious/prettier-config": "^6.0.0",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3"
+  },
+  "engines": {
+    "node": ">=24.15.0"
   },
   "authors": [
     "Tobias Reich <tobias@electerious.com>"
